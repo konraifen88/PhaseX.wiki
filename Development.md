@@ -1,5 +1,5 @@
 # MVC
-We used on this project the MVC concept. MVC means Model View Controller. You find an explaination here: http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
+We used on this project the MVC concept. MVC means Model View Controller. You find an explaination here: [Wiki](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
 
 ## Model:
 The Model contains all Data structures. Models are: 
